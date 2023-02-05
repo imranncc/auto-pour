@@ -1,0 +1,27 @@
+{
+  "embedded": [
+    "crossbar",
+    "holder bottom",
+    "holder top",
+    "processing unit",
+    "rocker arm"
+  ],
+  "parts": [
+    "crossbar",
+    "holder bottom",
+    "holder top",
+    "processing unit",
+    "rocker arm",
+    "holder"
+  ],
+  "drawings": [
+    "crossbar",
+    "holder bottom",
+    "holder top",
+    "processing unit",
+    "rocker arm",
+    "dowel",
+    "pivot",
+    "track"
+  ]
+}
