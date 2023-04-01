@@ -1,0 +1,10 @@
+[
+  [9, {"sample":65}],
+  [1, {"lift":true}],
+  [5, {"sample":110}],
+  [4, {"sample":20}],
+  [1, {"sample":20,"tilt":true}],
+  [1, {"sample":20}],
+  [1, {"sample":20,"tilt":true,"reset":true}],
+  [1, {"sample":20,"reset":true}]
+]
