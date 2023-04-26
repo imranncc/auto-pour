@@ -1,0 +1,26 @@
+name: Offline review checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python3 -B demo.py
+      - run: python3 -B compare.py
+      - run: python3 -B measure.py | tee measurements.txt
+      - run: python3 -B parts.py
+      - run: python3 -B -m unittest discover -v
+      - run: python3 -B demo.py | tail -1 | grep -q "no explicit stop before return"
+      - run: grep -q -- "-0.40 mm" measurements.txt && grep -q -- "+1.10 mm" measurements.txt && grep -q -- "-0.80 mm" measurements.txt
