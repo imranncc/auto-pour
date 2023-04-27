@@ -6,7 +6,7 @@ The extension counter starts at −90 and advances even while the window fills. 
 
 ## Alternative and cost
 
-Clamping hides a missing exit. Emitting a range diagnostic adds a model boundary that the original assignment lacks.
+Clamping hides a missing exit. Emitting a range diagnostic adds a model boundary absent from the original servo command.
 
 ## Review
 

@@ -1,6 +1,6 @@
 # Compare release-to-reverse with the saved stop command
 
-Evidence date or anchor — 2023-02-02. Milestone 4 p. 7 proposes reverse on release. The March 2 archive gives stop.
+Evidence date or anchor — 2023-02-02. The preliminary control sequence on p. 7 proposes reverse on release. The March 2 archive gives stop.
 
 Use the archived branch order for the replay. Hold produces forward and release stops the request after a fresh window.
 

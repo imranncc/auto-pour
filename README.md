@@ -1,8 +1,10 @@
 # Auto Pour
 
-Team 15 built an assistive pouring prototype. The holder adjusts to a container before a second movement tips it. This offline review connects the mechanism to three reported measurements and lets you inspect the control sequence one decision at a time.
+Auto Pour is an assistive pouring prototype. One actuator adjusts the holder to the container. A second actuator tips it. This offline review connects the mechanism to three reported measurements and lets you inspect the control sequence one decision at a time.
 
-Start with [the mechanism and team roles](docs/mechanism.md). The most revealing moment is poll 22. Pressing both controls still requests forward motion. Poll 23 then requests reverse and returns without an explicit stop. The trace shows software decisions only.
+Imran Chowdhury finalized the mechanical design, CAD and 3D printing and guided assembly. The team shared the design and fabrication work. Other contributors handled wiring and controller programming. See [the mechanism and contributor roles](docs/mechanism.md).
+
+Watch poll 22 in the demo. Pressing both controls still requests forward motion. Poll 23 then requests reverse and returns without an explicit stop. The trace shows software decisions only.
 
 ## Run a cycle
 
@@ -31,4 +33,4 @@ The team reported a 19.6 mm extension and 99.2 mm descent. Those figures describ
 
 ## Read the design evidence
 
-Start with [the task and its limits](docs/requirements.md). Compare [the proposed guide](docs/decisions/03-guide.md) with [the rocker](docs/decisions/04-rocker.md). The [decision directory](docs/decisions/) separates the dates of underlying observations from the later engineering review. The report measurements come from Team 15. All input streams and counterexamples were constructed for this offline review.
+Start with [the task and its limits](docs/requirements.md). Compare [the proposed guide](docs/decisions/03-guide.md) with [the rocker](docs/decisions/04-rocker.md). The [decision guide](docs/decisions.md) separates the dates of underlying observations from the later engineering review. The measurements come from the prototype team’s report. All input streams and counterexamples were constructed for this offline review.

@@ -1,6 +1,6 @@
 # Separate private disclosure from ordinary trace support
 
-Evidence date or anchor — 2023-03-08. Team submissions contain personal and course information.
+Evidence date or anchor — 2023-03-08. The original project files contain personal identifiers.
 
 Use fictional input for ordinary issues. Withhold sensitive evidence unless a verified private channel exists.
 

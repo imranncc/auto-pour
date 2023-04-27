@@ -1,6 +1,6 @@
 # What the mechanism must do
 
-Team 15 explored helping someone who struggles to lift and tip a container. Start with the container already on the platform. A useful cycle must locate the rim, allow the operator to start the adjustment and give them control over tipping. Evaluate loading separately.
+The team designed the prototype for people who find it difficult to lift and tip a container. Start with the container already on the platform. A useful cycle must locate the rim, allow the operator to start the adjustment and give them control over tipping. Evaluate loading separately.
 
 | Question | Evidence needed |
 | --- | --- |
