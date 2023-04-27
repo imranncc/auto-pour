@@ -1,6 +1,6 @@
 # Give reviewers a reproducible boundary for each claim
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-04-20. The overview drafts describe low effort and a fixed receiving location as objectives. The March report records limitations.
 

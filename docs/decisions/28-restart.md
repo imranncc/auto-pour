@@ -1,6 +1,6 @@
 # Check that a reset pulse is not queued across phases
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. The saved restart check is local to tilt.
 

@@ -1,6 +1,6 @@
 # Define the transfer task before evaluating the pour
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-01-26. Report p. 34, read with pp. 29–31.
 

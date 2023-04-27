@@ -1,6 +1,6 @@
 # Compare the startup command with the first lift request
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Top-level maximum command and local counter initialization.
 

@@ -1,6 +1,6 @@
 # Gate placement on five consecutive qualifying means
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Saved led_alert. The green and red outputs replace earlier flowchart ideas.
 

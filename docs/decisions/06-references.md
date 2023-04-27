@@ -1,6 +1,6 @@
 # Reconcile embedded part labels with the saved assembly
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-06. Assembly ZIP member dates, normalized labels and report figures 5–9.
 

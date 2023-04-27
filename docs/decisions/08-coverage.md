@@ -1,6 +1,6 @@
 # Identify drawing gaps in both directions
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-08. Report figures 5–9 and the eight saved drawing labels.
 

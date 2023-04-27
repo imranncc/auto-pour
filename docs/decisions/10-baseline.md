@@ -1,6 +1,6 @@
 # Count the sensor baseline once at both holder settings
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-08. Report p. 15 and table 2.
 

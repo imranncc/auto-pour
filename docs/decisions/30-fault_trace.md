@@ -1,6 +1,6 @@
 # Show where a stalled extension ends the trace
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. The archived extension has a range boundary. The terminal warning is a review safeguard.
 

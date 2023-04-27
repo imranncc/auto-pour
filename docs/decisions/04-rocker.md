@@ -1,6 +1,6 @@
 # Trace the replacement for the abandoned winch
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-02-23. Report p. 38, March 6 user description and March 8 report pp. 11–13.
 

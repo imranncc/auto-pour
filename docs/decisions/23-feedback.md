@@ -1,6 +1,6 @@
 # Separate operator feedback from fill-level detection
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-08. Report p. 17 proposes two different force measurements.
 

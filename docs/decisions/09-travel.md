@@ -1,6 +1,6 @@
 # Normalize the reported travel without losing its direction
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-08. Report pp. 15–16, tables 1–3.
 

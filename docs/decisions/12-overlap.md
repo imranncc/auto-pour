@@ -1,6 +1,6 @@
 # Advance the five-reading mean by one sample
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-02-18. February 11 and 18 notes on p. 37 and saved rolling_avg.
 

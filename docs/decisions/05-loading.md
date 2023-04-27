@@ -1,6 +1,6 @@
 # Distinguish assisted tipping from independent loading
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-04-20. Two overview drafts revisit the same objectives. The report pp. 15–17 identifies loading and kitchen footprint limits.
 

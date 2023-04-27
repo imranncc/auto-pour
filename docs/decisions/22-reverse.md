@@ -1,6 +1,6 @@
 # Model deliberate reset separately from button release
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Saved tilt restart branch.
 

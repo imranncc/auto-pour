@@ -1,6 +1,6 @@
 # Distinguish display readings from control samples
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Placement and extension call distance again inside print. Tilt has branches without that second call.
 

@@ -1,6 +1,6 @@
 # Reject invalid replay readings before updating the window
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. The archived sensor call has no supplied driver contract. Validation is a new review rule.
 

@@ -1,6 +1,6 @@
 # Check which side of the rounded placement limit wins
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Saved rolling_avg rounds before the comparison. Printed integers lose further precision.
 

@@ -1,6 +1,6 @@
 # Keep rim descent separate from an inferred tilt angle
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-08. Report table 3 and figure 7.
 

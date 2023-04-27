@@ -1,6 +1,6 @@
 # Expose warm-up travel and the first invalid servo request
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Saved cup_extend and configured angular range.
 
@@ -8,7 +8,7 @@ The extension counter starts at −90 and advances even while the window fills. 
 
 ## Alternative and cost
 
-Clamping hides a missing exit. Emitting a range diagnostic adds a model boundary that the original assignment lacks.
+Clamping hides a missing exit. Emitting a range diagnostic adds a model boundary absent from the original servo command.
 
 ## Review
 

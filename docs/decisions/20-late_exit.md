@@ -1,6 +1,6 @@
 # Check threshold exit at the last available extension step
 
-Retrospective proposal written 2026-12-23 · Team 15 review
+Retrospective proposal written 2026-12-23
 
 Evidence date or anchor — 2023-03-02. Branch order in cup_extend.
 
